@@ -1,0 +1,18 @@
+[project]
+name = "subspace-pca-leadlag"
+version = "0.1.0"
+description = "Independent reproduction of a subspace-regularized-PCA lead-lag strategy for JP/US sectors (SIG-FIN-036-13)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "statsmodels",
+    "matplotlib",
+    "yfinance",
+    "pyarrow",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
